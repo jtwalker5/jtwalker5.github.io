@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: docs   # GitHub Pages serves this folder
+  resources:
+    - "assets"
+
+website:
+  title: "Jacob Walker"
+  description: "Jacob Walker, Senior Research Analyst at the Federal Reserve Bank of Atlanta"
+  navbar:
+    left:
+      - href: research.qmd
+        text: Research
+      - href: papers.qmd
+        text: Publications
+      - href: talks.qmd
+        text: Talks & Media
+      - href: assets/CV.pdf
+        text: CV
+  page-footer:
+    center: "The views expressed here are my own and do not necessarily reflect those of the Federal Reserve Bank of Atlanta or the Federal Reserve System."
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true

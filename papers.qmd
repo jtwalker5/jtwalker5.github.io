@@ -1,0 +1,55 @@
+---
+title: "Publications"
+---
+
+## Works in progress
+
+- **Effective Marginal Tax Rates as a Barrier to Economic Mobility: New National, State, and Subpopulation Estimates**, with Paul Mohnen, Alexander Ruder, and Alvaro Sanchez. Forthcoming, *Working Paper Series*, Federal Reserve Bank of Atlanta.
+
+- **Understanding Renter Cost Burden Using Ratio and Residual Income Approaches**, with Pearse Haley and Sierra Stoney. Forthcoming, *Community and Economic Development Discussion Paper*, Federal Reserve Bank of Atlanta.
+
+- **The Cost of Climbing: Navigating Barriers to Upward Economic Mobility**, with Tiffani Horton and Stephanie Norris. Forthcoming, *Workers Perspective Brief*, Fed Communities.
+
+## Federal Reserve Bank of Atlanta
+
+- [**Nashville's Rental Affordability Mismatch: Who Gets Priced Out?**](https://www.atlantafed.org/research-and-data/publications/partners-update/2026/12/14/nashvilles-rental-affordability-mismatch-who-gets-priced-out), with Pearse Haley, Sierra Stoney, and Sarah Stein. *Partners Update*, December 14, 2026.
+
+- [**The Cost of Working: Childcare Affordability Analysis of Florida and Georgia**](https://www.atlantafed.org/research-and-data/publications/partners-update/2026/07/15/the-cost-of-working-childcare-affordability-analysis-of-florida-and-georgia), with Brittany Birken and John Rees. *Partners Update*, July 15, 2026.
+
+- [**What Enrollment Numbers Can (and Cannot) Tell Us About Access to Postsecondary Training Programs**](https://doi.org/10.29338/wc2026-02), with Tiffani Horton and Elizabeth Bogue-Simpson. *Workforce Currents* 02-2026, April 8, 2026.
+
+- [**Too Costly to Work? The Childcare Burden on Household Earnings**](https://doi.org/10.29338/dp2025-02), with Brittany Birken and John Rees. *Community and Economic Development Discussion Paper* 25-02, November 18, 2025.
+
+## Federal Reserve Bank of Richmond
+
+- [**Non-Credit Workforce Programs at Community Colleges**](https://www.richmondfed.org/region_communities/regional_data_analysis/regional_matters/2024/rm_02_22_24_noncredit_workforce_programs), with Laura Ullrich. *Regional Matters*, February 22, 2024.
+
+- [**Pell Grants and Community Colleges**](https://www.richmondfed.org/region_communities/regional_data_analysis/community_college_survey/community_college_insights/2024/pell_grants_and_community_colleges_20240209). *Community College Insights*, February 9, 2024.
+
+- [**New Insights on Dual Enrollment Students From the Survey of Community College Outcomes**](https://www.richmondfed.org/region_communities/regional_data_analysis/regional_matters/2023/rm_12_21_23_dual_enrollment_students_community_college_survey). *Regional Matters*, December 21, 2023.
+
+- [**Results From the Survey of Community College Outcomes Extended Pilot**](https://www.richmondfed.org/region_communities/regional_data_analysis/regional_matters/2023/rm_11_17_23_community_college_outcomes_survey), with Jason Kosakow and Laura Ullrich. *Regional Matters*, November 17, 2023.
+
+- [**Cooperative Innovative High Schools: North Carolina's Approach to How Community Colleges Educate High School Students**](https://www.richmondfed.org/region_communities/regional_data_analysis/community_college_survey/community_college_insights/2023/cc_20230901). *Community College Insights*, September 1, 2023.
+
+- [**Transferring and Restrictive Access to College Majors**](https://www.richmondfed.org/region_communities/regional_data_analysis/community_college_survey/community_college_insights/2023/cc_20230803). *Community College Insights*, August 3, 2023.
+
+- [**Community College Graduation Rates in the Fifth District**](https://www.richmondfed.org/region_communities/regional_data_analysis/community_college_survey/community_college_insights/2023/cc_20230627), with Laura Ullrich. *Community College Insights*, June 27, 2023.
+
+- [**How to Get the (High-Skilled) Workers?**](https://www.richmondfed.org/region_communities/regional_data_analysis/regional_matters/2022/rm_10_06_2022_high_skilled_workers), with Nicholas Haltom. *Regional Matters*, October 6, 2022.
+
+- [**Pell Grants and Community College Success: Improving Metrics via our Community College Survey**](https://www.richmondfed.org/region_communities/regional_data_analysis/regional_matters/2022/rm_09_08_2022_pell_grants), with Laura Ullrich. *Regional Matters*, September 8, 2022.
+
+- [**The Updated Employment Picture**](https://www.richmondfed.org/region_communities/regional_data_analysis/regional_matters/2022/rm_03_24_2022_updated_employment), with Nicholas Haltom. *Regional Matters*, March 24, 2022.
+
+- [**Regional Job Openings and Quits Rates Jolt to New Highs**](https://www.richmondfed.org/region_communities/regional_data_analysis/regional_matters/2021/rm_11_18_2021_jolts), with Joe Mengedoth. *Regional Matters*, November 18, 2021.
+
+## Manuscripts
+
+- **Redefining Success: The Federal Reserve Bank of Richmond's Survey of Community College Outcomes**, with Laura Ullrich and Jason Kosakow. 2023.
+
+## Selected graduate coursework papers
+
+- [**Student Debt Burden and the Implications for Financial Well-being**](https://github.com/jtwalker5/student-debt-financial-wellbeing). Applied Statistics & Econometrics I.
+
+- **Forecasting the U3 Unemployment Rate**. Econometric Time Series Analysis.

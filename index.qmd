@@ -1,0 +1,35 @@
+---
+title: "Jacob Walker"
+subtitle: "Senior Research Analyst, Federal Reserve Bank of Atlanta"
+toc: false
+about:
+  template: solana # Options: jolla, trestles, solana, marquee, broadside
+  image: assets/headshot.png # PLACEHOLDER: replace with a square photo of yourself
+  image-alt: "Jacob Walker"
+  links:
+    - text: "{{< iconify ic outline-email >}} Email"
+      href: mailto:jacobtw24@gmail.com
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jtwalker97/
+    # Uncomment and fill in when ready:
+    # - icon: github
+    #   text: GitHub
+    #   href: https://github.com/YOUR_USERNAME
+    # - text: "{{< iconify academicons google-scholar >}} Scholar"
+    #   href: https://scholar.google.com/citations?user=YOUR_ID
+    - text: "{{< iconify carbon document >}} CV"
+      href: assets/CV.pdf
+---
+
+I am a senior research analyst on the Community and Economic Development team at the Federal Reserve Bank of Atlanta. I work on the Policy Rules Database and the Public Benefits Calculator, and study how economic conditions and public policy affect low- to moderate-income households.
+
+My research covers benefits cliffs and effective marginal tax rates, childcare affordability, community colleges and workforce training, and housing. You can read more about [my research](research.qmd) or see my [publications](papers.qmd).
+
+Before joining the Atlanta Fed in 2024, I was a research associate at the Federal Reserve Bank of Richmond, where I led data development and analysis for the Survey of Community College Outcomes. I started my career as a forecasting analyst in the energy industry.
+
+## Education
+
+- M.A. in Economics and Analytics, Georgia State University (in progress)
+- B.S. in Economics, Virginia Commonwealth University, 2019
+- A.S. in Social Science, Reynolds Community College, 2017

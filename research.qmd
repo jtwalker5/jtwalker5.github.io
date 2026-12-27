@@ -1,0 +1,21 @@
+---
+title: "Research"
+---
+
+My work uses survey, administrative, and policy-rules data to study economic mobility for low- to moderate-income households.
+
+### Benefits cliffs and effective marginal tax rates
+
+As earnings rise, families can lose public benefits and owe more in taxes, which reduces the gain from working more or moving into a better-paid job. With Paul Mohnen, Alexander Ruder, and Alvaro Sanchez, I estimate effective marginal tax rates nationally, by state, and for subpopulations. I also help maintain the Atlanta Fed's Policy Rules Database, the Public Benefits Calculator, and related R packages.
+
+### Childcare affordability
+
+With Brittany Birken and John Rees, I study what childcare costs relative to household earnings and what that means for parents' decisions to work, with a focus on Florida and Georgia. See ["Too Costly to Work?"](https://doi.org/10.29338/dp2025-02) and ["The Cost of Working."](https://www.atlantafed.org/research-and-data/publications/partners-update/2026/07/15/the-cost-of-working-childcare-affordability-analysis-of-florida-and-georgia)
+
+### Community colleges and workforce training
+
+At the Richmond Fed, I worked on the Survey of Community College Outcomes, which was designed to improve how community college success is measured. Related work covers dual enrollment, Pell Grants, non-credit workforce programs, and [access to postsecondary training](https://doi.org/10.29338/wc2026-02).
+
+### Housing
+
+With Pearse Haley, Sierra Stoney, and Sarah Stein, I study rental affordability, including in [Nashville](https://www.atlantafed.org/research-and-data/publications/partners-update/2026/12/14/nashvilles-rental-affordability-mismatch-who-gets-priced-out). In forthcoming work with Pearse Haley and Sierra Stoney, I look at ratio and residual income measures of renters' cost burden.

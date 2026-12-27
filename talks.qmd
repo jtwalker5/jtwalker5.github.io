@@ -1,0 +1,17 @@
+---
+title: "Talks & Media"
+---
+
+## Presentations
+
+- **Considerations for Adult Learners in a Shifting Post-Secondary Education Landscape.** CAEL Annual Conference, November 2026.
+- **Effective Marginal Tax Rates as a Barrier to Economic Mobility: New National, State, and Subpopulation Estimates.** Federal Reserve System Community Development Research Meeting, November 2025.
+- **Very Open Ended: Using Focus Group Data to Inform the Beige Book.** Federal Reserve System Survey Workshop, November 2025.
+- **Applications of the Policy Rules Database R Package.** NAWRS Annual Workshop, August 2025.
+- **Non-Credit Workforce Programs at Community Colleges: Results from the Federal Reserve Bank of Richmond's Survey of Community College Outcomes.** West Virginia Broadband Workforce Council, June 2024.
+- **Dual Enrollment: Policy and Participation; Results from the Federal Reserve Bank of Richmond's Survey of Community College Outcomes.** Unlocking Potential, Expanding Opportunity: The Role of Dual Enrollment, North Carolina Community College System, February 2024.
+- **Redefining Success: The Federal Reserve Bank of Richmond's Survey of Community College Outcomes.** AAPOR Annual Conference, Spotlight Presentation, May 2023.
+
+## Media
+
+- [**Dual Enrollment: An Alternative Path to College For High Schoolers**](https://www.richmondfed.org/podcasts/speaking_of_the_economy/2024/speaking_2024_03_20_dual_enrollment), with Laura Ullrich. *Speaking of the Economy* podcast, Federal Reserve Bank of Richmond, March 20, 2024.

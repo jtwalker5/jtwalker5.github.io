@@ -1,0 +1,5 @@
+/* Small print for the disclaimer */
+.nav-footer { font-size: 0.8rem; }
+
+/* Breathing room between publication entries */
+main ol > li, main ul > li { margin-bottom: 0.6rem; }
