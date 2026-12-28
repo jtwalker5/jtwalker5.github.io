@@ -9,8 +9,6 @@ website:
   description: "Jacob Walker, Senior Research Analyst at the Federal Reserve Bank of Atlanta"
   navbar:
     left:
-      - href: research.qmd
-        text: Research
       - href: papers.qmd
         text: Publications
       - href: talks.qmd

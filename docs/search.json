@@ -21,6 +21,20 @@
     "text": "Media\n\nDual Enrollment: An Alternative Path to College For High Schoolers, with Laura Ullrich. Speaking of the Economy podcast, Federal Reserve Bank of Richmond, March 20, 2024."
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jacob Walker",
+    "section": "",
+    "text": "I am a senior research analyst on the Community and Economic Development team at the Federal Reserve Bank of Atlanta. I work on the Policy Rules Database and the Public Benefits Calculator, and study how economic conditions and public policy affect low- to moderate-income households.\nMy research covers benefits cliffs and effective marginal tax rates, childcare affordability, community colleges and workforce training, and housing. You can read more in my publications.\nBefore joining the Atlanta Fed in 2024, I was a research associate at the Federal Reserve Bank of Richmond, where I led data development and analysis for the Survey of Community College Outcomes. I started my career as a forecasting analyst in the energy industry."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Jacob Walker",
+    "section": "Education",
+    "text": "Education\n\nM.A. in Economics and Analytics, Georgia State University (in progress)\nB.S. in Economics, Virginia Commonwealth University, 2019\nA.S. in Social Science, Reynolds Community College, 2017"
+  },
+  {
     "objectID": "papers.html",
     "href": "papers.html",
     "title": "Publications",
@@ -61,26 +75,5 @@
     "title": "Publications",
     "section": "Selected graduate coursework papers",
     "text": "Selected graduate coursework papers\n\nStudent Debt Burden and the Implications for Financial Well-being. Applied Statistics & Econometrics I.\nForecasting the U3 Unemployment Rate. Econometric Time Series Analysis."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Jacob Walker",
-    "section": "",
-    "text": "I am a senior research analyst on the Community and Economic Development team at the Federal Reserve Bank of Atlanta. I work on the Policy Rules Database and the Public Benefits Calculator, and study how economic conditions and public policy affect low- to moderate-income households.\nMy research covers benefits cliffs and effective marginal tax rates, childcare affordability, community colleges and workforce training, and housing. You can read more about my research or see my publications.\nBefore joining the Atlanta Fed in 2024, I was a research associate at the Federal Reserve Bank of Richmond, where I led data development and analysis for the Survey of Community College Outcomes. I started my career as a forecasting analyst in the energy industry."
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Jacob Walker",
-    "section": "Education",
-    "text": "Education\n\nM.A. in Economics and Analytics, Georgia State University (in progress)\nB.S. in Economics, Virginia Commonwealth University, 2019\nA.S. in Social Science, Reynolds Community College, 2017"
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "My work uses survey, administrative, and policy-rules data to study economic mobility for low- to moderate-income households.\n\nBenefits cliffs and effective marginal tax rates\nAs earnings rise, families can lose public benefits and owe more in taxes, which reduces the gain from working more or moving into a better-paid job. With Paul Mohnen, Alexander Ruder, and Alvaro Sanchez, I estimate effective marginal tax rates nationally, by state, and for subpopulations. I also help maintain the Atlanta Fed’s Policy Rules Database, the Public Benefits Calculator, and related R packages.\n\n\nChildcare affordability\nWith Brittany Birken and John Rees, I study what childcare costs relative to household earnings and what that means for parents’ decisions to work, with a focus on Florida and Georgia. See “Too Costly to Work?” and “The Cost of Working.”\n\n\nCommunity colleges and workforce training\nAt the Richmond Fed, I worked on the Survey of Community College Outcomes, which was designed to improve how community college success is measured. Related work covers dual enrollment, Pell Grants, non-credit workforce programs, and access to postsecondary training.\n\n\nHousing\nWith Pearse Haley, Sierra Stoney, and Sarah Stein, I study rental affordability, including in Nashville. In forthcoming work with Pearse Haley and Sierra Stoney, I look at ratio and residual income measures of renters’ cost burden."
   }
 ]
